@@ -3,3 +3,4 @@
 [[ChatLog]]
 ###Documentation
 [[MinecraftServer.js]]
+[[Logger.js]]
