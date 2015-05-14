@@ -1,5 +1,5 @@
 [[Accueil|Home]]
 ###Tutoriels
-Rien pour le moment
+[[ChatLog]]
 ###Documentation
 [[MinecraftServer.js]]
