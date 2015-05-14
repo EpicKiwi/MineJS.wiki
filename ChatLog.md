@@ -106,3 +106,32 @@ Le type peut être de type info,error,check et message. Tout ces types on leur c
 ```javascript
 MineJS.getIo().emit("notif",{type:"message",message:message});
 ```
+
+Apres un petit test on obtiens ce que l'on cherchait
+![Notification](https://dl.dropboxusercontent.com/u/50252996/Karton/notif.png)
+
+###Conclusion
+On constate que l'on peut créer une application d’arrière-plan facilement a l'aide des différentes librairies du cœur. Bien sur notre application reste basique mais on peut imaginer diverses améliorations comme afficher le nom du joueur qui pose la question mais je vous laisse faire.
+
+Je vous donne le code complet en guise de conclusion
+
+```javascript
+var Application = require(__dirname+"/../../core/Application");
+var MinecraftServer = require(__dirname+"/../../core/MinecraftServer");
+var MineJS = require(__dirname+"/../../core/MineJS");
+
+var chatLog = new Application.back({
+	id: 			"chatLog",
+	name: 			"ChatLog",
+	description: 	"Permet aux joueurs de notifier les admins",
+
+	init: 			function(){
+		MinecraftServer.addLogMatch(/<.+> @minejs .+/i,function(mess){
+			var message = mess.replace(/<.+> @minejs (.+)/i,"$1");
+			MineJS.getIo().emit("notif",{type:"message",message:message});
+		});
+	},
+});
+
+module.exports = chatLog;
+```
