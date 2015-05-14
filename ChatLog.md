@@ -90,3 +90,17 @@ Passons maintenant à la notification des administrateurs. On souhaite notifier 
 var MineJS = require(__dirname+"/../../core/MineJS");
 ```
 
+Pour notifier il faut déclencher l’événement `notif` avec comme argument un objet de ce type : 
+
+```javascript
+{
+    type: //Type de notification
+    message: //Message à afficher
+}
+```
+
+Le type peut être de type info,error,check et message. Tout ces types on leur couleur et icone associés que je vous laisse découvrir :wink:. Nous allons ici simplement envoyer une notification de type message avec comme seul message ce que dit le joueur on se retrouve alors avec l’instruction suivante :
+
+```javascript
+MineJS.getIo().emit("notif",{type:"message",message:message});
+```
