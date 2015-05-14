@@ -1,4 +1,4 @@
->**ATTENTION** ce tutoriel n'est pas terminé. Il maque surement des choses, je vous invite donc à m'en informer si vous trouvez un erreur.
+>**ATTENTION** ce tutoriel est sorti il y a peu de temps. Il a surement des erreurs, je vous invite donc à m'en informer si vous en trouvez une.
 
 Bonjour,
 Dans ce tutoriel je vous propose de créer un application d’arrière-plan très simple nommée ChatLog. Cette application permet d'envoyer une notification a toutes les connexions Socket à MineJS des qu'un joueur en jeu tape dans le chat un message du type `@MineJS J'aime node !`.
