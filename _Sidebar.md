@@ -1,5 +1,5 @@
 [[Accueil|Home]]
 ###Tutoriels
-[[ChatLog]]
+Rien pour le moment
 ###Documentation
-Rien pour le momment
+Rien pour le moment
