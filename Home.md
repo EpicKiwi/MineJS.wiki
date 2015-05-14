@@ -6,6 +6,6 @@ Bienvenue sur le wiki du panel d'administration MineJS vous pourrez trouver ici 
  * chatLog : créer une application d’arrière-plan (A venir)
 
 ##Documentation
-###Serveur Minecraft
-[[MinecraftServer.js]]
-[[Evenements du serveur Minecraft]]
+**Serveur Minecraft**
+* [[MinecraftServer.js]]
+* [[Evenements du serveur Minecraft]]
