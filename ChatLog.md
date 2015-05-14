@@ -34,7 +34,7 @@ Pour chaque fichier du cœur que l'on utilisera il faudra les indure comme cela 
 Maintenant place a la création de l'application.
 
 ```javascript
-var config = new Application.back({
+var chatLog = new Application.back({
 	id: 		"chatLog",
 	name: 		"ChatLog",
 	description: 	"Permet aux joueurs de notifier les admins",
@@ -42,9 +42,11 @@ var config = new Application.back({
 	init: 		function(){});
 	}
 });
+
+module.exports = chatLog;
 ```
 
-Ce code n'est pas très compliqué a comprendre. Dans un premier temps on crée un nouvel objet Application d’arrière-plan en faisant appel au constructeur `back()` du fichier [[Application.js]] et on lui donne en argument un objet comprenant les paramètres de notre application.
+Ce code n'est pas très compliqué a comprendre. Dans un premier temps on crée un nouvel objet Application d’arrière-plan en faisant appel au constructeur `back()` du fichier [[Application.js]] et on lui donne en argument un objet comprenant les paramètres de notre application puis on exporte l'objet obtenu.
 
 On retrouve alors l'identifiant, le nom , la description et un autre parametre `init` sous forme d'une fonction. la fonction `init` est appelée lors du démarrage du serveur sur chacune des applications qu'elle soit graphique ou d’arrière-plan juste après avoir initialisé le fichier [[MinecraftServer.js]] et avant de lancer le serveur web. C'est ici que le code de notre application va se trouver et c'est pour cela que je ne vais pas redonner le code de base dans le reste du tutoriel mais que je me contenterais de donner le contenu de la fonction `init`.
 
