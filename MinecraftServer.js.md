@@ -1,7 +1,7 @@
 Le fichier MinecraftServer.js permet le contrôle du serveur minecraft
 
 ###Init()
-Anitialise le serveur minecraft. Elle vas charger les versions disponibles, charger la configuration et démarrer le serveur si spécifié dans le configuration global de MineJS.
+Initialise le serveur minecraft. Elle vas charger les versions disponibles, charger la configuration et démarrer le serveur si spécifié dans le configuration global de MineJS.
 Il n'est pas recommandé d'utiliser cette fonction dans les applications.
 
 ###run()
