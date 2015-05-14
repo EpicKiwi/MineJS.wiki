@@ -19,7 +19,7 @@ Redémarre le serveur
 ###IsRunnin()
 Renvoie true si le serveur est lancé false si non
 
-###sendCommand([string])
+###sendCommand(string)
 Envoie une commande au serveur
 
 ###isOutdated()
@@ -43,10 +43,10 @@ Charge la configuration du serveur (server.properties) dans la variable config. 
 ###saveConfig()
 Sauvegarde le contenu de la variable config dans le fichier server.properties en suivant la nomenclature (clé = valeur)
 
-###addLogMatch([string|regExp],[function])
+###addLogMatch(string|regExp,function)
 Ajoute un LogMatch. A chaque ligne de log du serveur minecraft la chaîne de caractère ou l'expression régulière est comparée a cette ligne et la fonction callback est appelée si il y a correspondance avec comme argument la ligne de log sous forme de chaîne de caractère.Retourne l'identifiant du logMatch.
 
-###removeLogMatch([int])
+###removeLogMatch(int)
 Supprime le logMatch d'identifiant donné en argument.
 
 ###getPath()
