@@ -36,8 +36,8 @@ Maintenant place a la création de l'application.
 ```javascript
 var config = new Application.back({
 	id: 		"chatLog",
-	name: 		"Chat Log",
-	description: 	"Permet de notifier MineJS des qu'un joueur precede une phrase du chat par @MineJS",
+	name: 		"ChatLog",
+	description: 	"Permet aux joueurs de notifier les admins",
 
 	init: 		function(){});
 	}
