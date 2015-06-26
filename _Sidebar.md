@@ -2,5 +2,5 @@
 ###Tutoriels
 [[ChatLog]]
 ###Documentation
-[[MinecraftServer.js]]
+[[MinecraftServer.js]]  
 [[Logger.js]]
